@@ -1,0 +1,13 @@
+Doukoku Soshite... (Saturn) - English translation v1.0 - SHA-1 checksums
+
+The release download
+e897d7dc1301d63c75ef8cb7019bf0ac2481cfe6  DoukokuSoshite-EN-v1.0.zip
+
+Files inside the zip
+a275bce4d5b8ac2d1ea35c82fafa4b9d9286cdb7  DoukokuSoshite-EN-v1.0.xdelta
+
+Your original files
+6eb25d14fce0f7afadfc769f58ece8b5d2122a2a  Doukoku Soshite... (Japan) (2M) (Track 1).bin
+
+After patching
+de2e5e91f9df99757c1bfadcbf653bb870d0d0fe  Doukoku Soshite... (English) (Track 1).bin
